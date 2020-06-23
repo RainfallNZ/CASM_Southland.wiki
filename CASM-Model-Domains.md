@@ -1,6 +1,6 @@
 The Environment Southland region was divided into four areas to enable preparation of the CASM models that would not be too complex.
-These models will be Waiau, Aparima and Pourakino, Oreti, Matuara and Waituna.  
-Each model may contain one or more of Environment Southland's Freshwater Management Units (FMUs).  
+These models have been called: Waiau, Aparima and Pourakino, Oreti, Matuara and Waituna.  
+Each model contains one or more of Environment Southland's Freshwater Management Units (FMUs).  
 The aggregation of FMU to each model are as follows:
 ### Waiau 
 Waiau+Fiordland Southern + Te Weawea
